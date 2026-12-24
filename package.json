@@ -20,7 +20,7 @@
     "check": "node scripts/build-brand.mjs --check && npm test"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.7",
+    "@11ty/eleventy": "3.2.0",
     "parse5": "8.0.1",
     "playwright": "1.63.0"
   }
